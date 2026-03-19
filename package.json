@@ -1,0 +1,27 @@
+{
+  "name": "multi-llm-workflow-engine",
+  "version": "1.0.0",
+  "description": "MCP server that routes coding tasks across Gemini, Claude Opus, and GPT Codex",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts",
+    "dev:http": "cross-env MCP_TRANSPORT=http ts-node src/server.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.41.0",
+    "@google/generative-ai": "^0.21.0",
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "openai": "^4.92.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.2"
+  }
+}

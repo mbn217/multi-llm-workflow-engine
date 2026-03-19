@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "multi-llm-workflow-engine": {
+      "command": "node",
+      "args": ["dist/server.js"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}
